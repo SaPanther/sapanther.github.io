@@ -5,29 +5,68 @@ document.addEventListener("DOMContentLoaded", () => {
   // GSAP
   try {
     gsap.registerPlugin(ScrollTrigger);
+    const cover = document.querySelector(".cover-image");
     const nav = document.querySelector(".site-nav");
-    const navHeight = nav.offsetHeight;
-    const title = document.querySelector("#title h1");
+    const titleWrap = document.querySelector("#title");
+    const title = titleWrap.querySelector("h1");
+
+    // Scroll position where the header reaches the top and sticks.
+    const stickPoint = () =>
+      cover.offsetHeight + parseFloat(getComputedStyle(nav).marginTop);
+
+    // Where the big title starts, measured fresh at every resize so it
+    // always fits the screen: as wide as 88% of the cover (never more
+    // than 4x), centred across it, a little above the middle.
+    const big = () => {
+      const w = title.offsetWidth;
+      const h = title.offsetHeight;
+      const coverBox = cover.getBoundingClientRect();
+      const wrapBox = titleWrap.getBoundingClientRect();
+      const scale = Math.min(
+        4,
+        (coverBox.width * 0.88) / w,
+        (cover.offsetHeight * 0.3) / h,
+      );
+      // title centre, untransformed, with the page scrolled to the top
+      const cx = wrapBox.left + title.offsetLeft + w / 2;
+      const cy = stickPoint() + titleWrap.offsetTop + title.offsetTop + h / 2;
+      return {
+        scale,
+        x: coverBox.left + coverBox.width / 2 - cx,
+        y: cover.offsetHeight * 0.42 - cy,
+      };
+    };
+    let state = big();
 
     gsap.fromTo(
       title,
       {
-        scale: 4,
-        y: -navHeight * 4.854,
+        scale: () => state.scale,
+        x: () => state.x,
+        y: () => state.y,
       },
       {
-        scale: 1.125,
+        scale: 1,
+        x: 0,
         y: 0,
-        duration: 1,
+        ease: "power2.out",
         scrollTrigger: {
-          trigger: "#title",
-          end: "bottom top",
-          invalidateOnRefresh: true,
+          trigger: cover,
+          start: 0,
+          end: () => stickPoint(),
           scrub: 2,
-          ease: "power2.out",
+          invalidateOnRefresh: true,
+          onRefreshInit: () => {
+            state = big();
+          },
         },
       },
     );
+
+    // System fonts can swap in late; re-measure once they're ready.
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => ScrollTrigger.refresh());
+    }
 
     document.querySelectorAll(".scroll_wrap").forEach((wrap) => {
       const triggers = wrap.querySelectorAll(".scroll_trigger");

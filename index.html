@@ -16,32 +16,92 @@
       media="(prefers-color-scheme: dark)"
     />
     <title>Web Dev | &copy; JQL 2026</title>
-    <link rel="stylesheet" href="core/css/style.css" />
+        <link rel="stylesheet" href="core/css/style.css" />
   </head>
   <body>
+    <script>
+      try { document.body.classList.add(localStorage.getItem("theme") || "dark"); }
+      catch (e) { document.body.classList.add("dark"); }
+    </script>
 
     <div id="page-0"></div>
     <div class="cover-image"></div>
 
     <header id="site-header" class="is-nav">
-      <nav class="site-nav">
-        <ul>
-          <li><a href="#page-0" class="menu-items">Home</a></li>
-          <li><a href="#page-1" class="menu-items">Sing</a></li>
-          <li><a href="#page-2" class="menu-items">Write</a></li>
-          <li><a href="#page-3" class="menu-items">Work</a></li>
-          <li><a href="#page-4" class="menu-items">Antifa</a></li>
-          <li><a href="#page-5" class="menu-items">Develop</a></li>
-          <li><a href="#page-6" class="menu-items">Contact</a></li>
-          <li><a href="channel-pulse" class="menu-items">Pulse</a></li>
-        </ul>
+      <div class="site-nav">
+        <nav class="navbar" aria-label="Main">
+          <ul class="navbar-nav">
+          <li class="logo">
+            <a href="#page-0" class="nav-link" aria-label="JQL Creative, back to top">
+              <span class="link-text logo-text">JQL</span>
+              <i class="fas fa-angle-double-right" aria-hidden="true"></i>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#page-0" class="nav-link">
+              <i class="fas fa-home" aria-hidden="true"></i>
+              <span class="link-text">Home</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#page-1" class="nav-link">
+              <i class="fas fa-microphone" aria-hidden="true"></i>
+              <span class="link-text">Sing</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#page-2" class="nav-link">
+              <i class="fas fa-keyboard" aria-hidden="true"></i>
+              <span class="link-text">Write</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#page-3" class="nav-link">
+              <i class="fas fa-person-walking" aria-hidden="true"></i>
+              <span class="link-text">Work</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#page-4" class="nav-link">
+              <i class="fas fa-peace" aria-hidden="true"></i>
+              <span class="link-text">Antifa</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#page-5" class="nav-link">
+              <i class="fas fa-laptop-code" aria-hidden="true"></i>
+              <span class="link-text">Develop</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#page-6" class="nav-link">
+              <i class="fas fa-at" aria-hidden="true"></i>
+              <span class="link-text">Contact</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="channel-pulse/" class="nav-link">
+              <i class="fas fa-wave-square" aria-hidden="true"></i>
+              <span class="link-text">Pulse</span>
+            </a>
+          </li>
+          <li class="nav-item theme-item">
+            <button type="button" id="themeButton" class="nav-link" aria-label="Change theme">
+              <i class="fas fa-sun theme-icon" id="darkIcon" aria-hidden="true"></i>
+              <i class="fas fa-glasses theme-icon" id="lightIcon" aria-hidden="true"></i>
+              <i class="fas fa-star-and-crescent theme-icon" id="solarIcon" aria-hidden="true"></i>
+              <span class="link-text" id="themeLabel">Theme</span>
+            </button>
+          </li>
+          </ul>
+        </nav>
         <div class="site-title" id="title">
           <h1>JQL Creative</h1>
         </div>
         <div class="copy-right">
-          <p>&copy; 2026 All Rights Reserved</p>
+          <p>&copy; 2026 all rights reserved</p>
         </div>
-      </nav>
+      </div>
     </header>
     <div class="section"></div>
     <div class="scroll_wrap">
@@ -64,7 +124,7 @@
         </div>
         <div role="listitem" class="scroll_trigger" id="page-3">
           <img
-            src="assets/img/brothel.png"
+            src="assets/img/brothel.jpg"
             loading="lazy"
             alt=""
             class="scroll_background"
@@ -110,7 +170,7 @@
           </div>
           <div role="listitem" class="scroll_item">
             <h1 class="scroll_title">
-              Timeless Writing: Exploring the Methods and Inovations of Freelance
+              Timeless Writing: Exploring the Methods and Innovations of Freelance
               Journalism
             </h1>
             <img
@@ -213,6 +273,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/all.min.js"></script>
     <script src="core/js/contact.js"></script>
+    <script src="core/js/theme.js"></script>
     <script type="module" src="core/js/app.js"></script>
   </body>
 </html>
