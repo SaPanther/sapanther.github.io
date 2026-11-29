@@ -17,11 +17,10 @@
   --fsc-base: clamp(0.875rem, 1cqi, 1rem);
   --space-base: clamp(0.5rem, 2vw, 1rem);
   --height-base: 30vmin;
-  --aspect-ratio: calc(16 / 9);
   --panel-min: 14rem;
   /* Derived scale */
-  --phi--2: calc(1 * (var(--phi) * var(--phi)));
-  --phi--1: calc(1 * var(--phi));
+  --phi--2: calc(1 / (var(--phi) * var(--phi))); /* ≈ 0.382 */
+  --phi--1: calc(1 / var(--phi)); /* ≈ 0.618 */
   --phi-0: 1;
   --phi-1: var(--phi);
   --phi-2: calc(var(--phi) * var(--phi));
@@ -138,7 +137,7 @@ html {
   -moz-tab-size: 2;
     -o-tab-size: 2;
        tab-size: 2;
-  word-break: break-word;
+  overflow-wrap: break-word; /* breaks only words too long to fit */
   line-height: 1.5rem;
 }
 
@@ -197,7 +196,7 @@ a {
   text-decoration: none;
 }
 a:not(:is(:hover, :focus)) {
-  text-decoration-color: color-mix(in srgb currentColor, transparent 50%);
+  text-decoration-color: color-mix(in srgb, currentColor, transparent 50%);
 }
 
 sub,
@@ -219,9 +218,6 @@ input,
 select,
 textarea,
 button {
-  -webkit-appearance: base;
-     -moz-appearance: base;
-          appearance: base;
   font: inherit;
 }
 
@@ -286,7 +282,7 @@ caption {
   font-size: 90%;
 }
 
-.screen-reader-only:not {
+.screen-reader-only {
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
   height: 1px;
