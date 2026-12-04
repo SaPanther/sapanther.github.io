@@ -1,0 +1,20 @@
+a.page-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .65rem 1.15rem;
+  border: 1px solid #87baff;
+  border-radius: .65rem;
+  background: #105ab8;
+  color: #fff;
+  font: 600 1rem/1.3 system-ui, sans-serif;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgb(0 27 70 / 25%);
+}
+
+a.page-link:hover { background: #08458f; }
+a.page-link:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+.scroll_item .page-link { margin-top: .85rem; }
+.guide-intro .page-link { margin-bottom: 1rem; }
+.screed-return { position: fixed; top: 1rem; left: 1rem; z-index: 20; }

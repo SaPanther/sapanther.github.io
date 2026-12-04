@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap');
+@import url('https://fonts.googleapis.com/css?family=lato:400,700,300');
+
+html {
+  background-color: #dbad84;
+  height: 100%;
+  font-family: "Abril Fatface", serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  box-sizing: border-box;
+  color: whitesmoke;
+}
+
+html, body {
+  font-family: "Lato", sans-serif;
+  font-size: 1.25rem;
+  min-height: 100%;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+.section{
+  min-height: 100dvh;
+}
+
+img {
+  max-width: 100%;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Abril Fatface", serif;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+}
+
+h1 {
+  font-size: 9vw;
+  line-height: 1;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 5vw;
+  line-height: 1;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 2vw;
+  line-height: 1;
+  margin-top: 0;
+}
+
+.contain {
+  margin: 0 10%;
+}
+
+.hero-text {
+  width: 80%;
+  float: left;
+}
+
+.cat{
+  font-size: 26px;
+  letter-spacing: 2px;
+  position: relative;
+  display: inline-block;
+  text-transform: uppercase;
+  color: #FFF;
+  margin-top: 30px;
+}
+
+.cat::after {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  content: "";
+  width: 60px;
+  height: 1px;
+  background-color: #fff;
+  margin-left: 5px;
+}
+
+.cat.margin-bottom{
+  margin-bottom: 1rem;
+}
+
+.description {
+  letter-spacing: 1px;
+  width: 100%;
+  float: left;
+  margin-bottom: 1rem;
+}
+
+.description p {
+  font-family: "Lato", sans-serif;
+  font-size: 1.25rem;
+}
+
+#bg{
+  z-index: -1;
+  position: fixed;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+}
+
+#bg img {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+  max-width: 900px;
+}
+
+.image-one{
+  width: 80%;
+  float: left;
+  margin-right: 50%;
+  margin-bottom: 50px;
+}
+
+@media (min-width: 1280px) {
+  .description {
+    width: 50%;
+  }
+}
+
+@media (min-width: 600px) {
+  .hero-text {
+    width: 50%;
+  }
+  .image-one {
+     width: 100%;
+     padding-bottom: 20px;
+  }
+}

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="foxLogo-light.png"
+      type="image/png"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      rel="shortcut icon"
+      href="foxLogo-dark.png"
+      type="image/png"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta
+      name="description"
+      content="Follow a single HTML file from your computer to a free website on GitHub Pages."
+    />
+    <title>Web Dev | GitHub Pages</title>
+    <link rel="stylesheet" href="core/css/style.css" />
+    <link rel="stylesheet" href="../core/css/page-links.css" />
+  </head>
+  <body>
+    <main class="site">
+      <div class="section fx-con quickstart">
+        <article
+          class="info-box fx-sm guide"
+          aria-label="GitHub Pages quickstart"
+        >
+          <div class="guide-intro">
+            <a class="page-link" href="../index.html#page-5">← Back to Building the Web</a>
+            <h1>From a local file to a live site</h1>
+            <p>
+              A GitHub Pages quickstart for publishing your first website for
+              free.
+            </p>
+            <a class="mobile-tile-link" href="#chapters"
+              >Jump to the chapter tiles</a
+            >
+          </div>
+          <section class="chapter" aria-labelledby="first-page">
+            <h2 id="first-page" tabindex="-1">Write your first page</h2>
+            <p>
+              Save the example below as <code>index.html</code> and open it in
+              your browser. That little page is the whole starting point. GitHub
+              Pages can publish HTML, CSS, and JavaScript from a public
+              repository on GitHub Free.
+            </p>
+            <pre><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;My first site&lt;/title&gt;
+  &lt;h1&gt;Hello, web!&lt;/h1&gt;
+  &lt;p&gt;I made this page.&lt;/p&gt;
+&lt;/html&gt;</code></pre>
+          </section>
+          <section class="chapter" aria-labelledby="address">
+            <h2 id="address" tabindex="-1">Create a public repository</h2>
+            <p>
+              Sign in to GitHub and choose <strong>New repository</strong>. Name
+              it <code>username.github.io</code>, replacing
+              <code>username</code> with your GitHub username. Choose
+              <strong>Public</strong>, initialize it with a README, and create
+              it. The repository name gives your personal site its default
+              address.
+            </p>
+          </section>
+          <section class="chapter" aria-labelledby="files">
+            <h2 id="files" tabindex="-1">Add your site files</h2>
+            <p>
+              In the repository, use <strong>Add file → Upload files</strong> to
+              add <code>index.html</code>. If your site has a stylesheet,
+              scripts, or images, upload those too and keep their relative paths
+              intact. Put <code>index.html</code> at the top level, alongside
+              the README, then commit to <code>main</code>.
+            </p>
+          </section>
+          <section class="chapter" aria-labelledby="publish">
+            <h2 id="publish" tabindex="-1">Turn on GitHub Pages</h2>
+            <p>
+              Open your repository's <strong>Settings → Pages</strong>. Under
+              <strong>Build and deployment</strong>, choose
+              <strong>Deploy from a branch</strong>. Select
+              <code>main</code> and <strong>/(root)</strong>, then save. GitHub
+              will deploy the files from that branch and folder.
+            </p>
+          </section>
+          <section class="chapter" aria-labelledby="visit">
+            <h2 id="visit" tabindex="-1">Open your live site</h2>
+            <p>
+              Once the deployment finishes, return to
+              <strong>Settings → Pages</strong> and click
+              <strong>Visit site</strong>. Your page will be at
+              <code>https://username.github.io</code>. The first publish can
+              take up to ten minutes. Once you see your heading, send the
+              address to someone else.
+            </p>
+          </section>
+          <section class="chapter" aria-labelledby="grow">
+            <h2 id="grow" tabindex="-1">Publish your next change</h2>
+            <p>
+              Change the heading, add a stylesheet, or make a second page.
+              Commit your changes to <code>main</code> and Pages will deploy
+              them to the same address. If an update stalls, check the Pages
+              deployment in your repository's <strong>Actions</strong> tab.
+            </p>
+          </section>
+          <p class="guide-source">
+            Based on the
+            <a href="https://docs.github.com/en/pages/quickstart"
+              >GitHub Pages quickstart</a
+            >.
+          </p>
+        </article>
+
+        <section
+          class="fx-lg bento-pane"
+          id="chapters"
+          aria-label="Illustrated quickstart chapters"
+        >
+          <div class="bento">
+            <div class="flex-columns">
+              <div class="col-1">
+                <a
+                  class="o-row-1 chapter-tile"
+                  href="#first-page"
+                  aria-describedby="first-page"
+                >
+                  <img
+                    class="tile-image"
+                    src="https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&amp;dpr=1&amp;h=750&amp;w=1260"
+                    alt=""
+                  />
+                  <span
+                    >Write your first page
+                    <span aria-hidden="true">↗</span></span
+                  >
+                </a>
+                <div class="o-row-2">
+                  <a
+                    class="o-box-1 chapter-tile"
+                    href="#address"
+                    aria-describedby="address"
+                  >
+                    <img
+                      class="tile-image"
+                      src="https://images.unsplash.com/photo-1566241440091-ec10de8db2e1?fm=png&amp;w=850"
+                      alt=""
+                    />
+                    <span
+                      >Create a repository
+                      <span aria-hidden="true">↗</span></span
+                    >
+                  </a>
+                  <a
+                    class="o-box-2 chapter-tile"
+                    href="#files"
+                    aria-describedby="files"
+                  >
+                    <img
+                      class="tile-image"
+                      src="https://images.unsplash.com/photo-1657882679697-2dcdacbc917f?fm=png&amp;w=850"
+                      alt=""
+                    />
+                    <span
+                      >Add your site files
+                      <span aria-hidden="true">↗</span></span
+                    >
+                  </a>
+                </div>
+              </div>
+              <div class="col-2">
+                <a
+                  class="t-row-1 chapter-tile"
+                  href="#publish"
+                  aria-describedby="publish"
+                >
+                  <img
+                    class="tile-image"
+                    src="https://images.unsplash.com/flagged/photo-1579274216947-86eaa4b00475?fm=png&amp;w=850"
+                    alt=""
+                  />
+                  <span
+                    >Deploy from main <span aria-hidden="true">↗</span></span
+                  >
+                </a>
+                <a
+                  class="t-row-2 chapter-tile"
+                  href="#visit"
+                  aria-describedby="visit"
+                >
+                  <img
+                    class="tile-image"
+                    src="https://images.unsplash.com/photo-1594859275898-3022b3be0b98?fm=png&amp;w=850"
+                    alt=""
+                  />
+                  <span
+                    >Visit your live site
+                    <span aria-hidden="true">↗</span></span
+                  >
+                </a>
+                <a
+                  class="t-row-3 chapter-tile"
+                  href="#grow"
+                  aria-describedby="grow"
+                >
+                  <img
+                    class="tile-image"
+                    src="https://images.unsplash.com/photo-1719253479758-9ab3a77e3af5?fm=png&amp;w=850"
+                    alt=""
+                  />
+                  <span
+                    >Publish an update <span aria-hidden="true">↗</span></span
+                  >
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
