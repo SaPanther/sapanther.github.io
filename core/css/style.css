@@ -168,6 +168,11 @@ h2 {
   letter-spacing: -0.02rem;
 }
 
+h3 {
+  font-weight: 700;
+  letter-spacing: -0.01rem;
+}
+
 h1,
 h2,
 h3 {
